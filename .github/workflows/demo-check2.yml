@@ -1,0 +1,17 @@
+name: Demo Check2
+
+on:
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  simple-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v4
+
+      - name: Run a test command
+        run: |
+          echo "Running checks..."
+          exit 0 # Change to 'exit 1' to see a failed check
