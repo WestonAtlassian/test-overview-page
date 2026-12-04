@@ -14,4 +14,4 @@ jobs:
       - name: Run a test command
         run: |
           echo "Running checks..."
-          exit 1 # Change to 'exit 1' to see a failed check
+          exit 0 # Change to 'exit 1' to see a failed check
